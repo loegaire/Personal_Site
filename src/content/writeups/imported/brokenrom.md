@@ -21,8 +21,8 @@ featured: true
 ## TL;DR
 1. **The tool.** `corrupt` XORs a mask into every one of the ROM's 1020 code bytes. The first 17 masks are `f(encflag[i])`; the remaining 1003 come from a PRNG (FNV-1a → splitmix64 → PCG64) seeded from those 17. So *everything* hinges on 17 unknown bytes.
 2. **The leak.** The ROM carries an integrity blob of the *low nibbles* of the original code. It was not corrupted, so comparing it with the broken code reveals the low 4 bits of all 1020 masks.
-3. **The search.** Each of the 17 positions then has only 1–8 candidate masks (241.4 combinations in total). An AVX-512 brute force checks each against the 1003 PRNG-derived nibbles and finds the answer in ~36 s. The repaired code matches the SHA-256 in the header.
-4. **The cipher.** The repaired ROM encrypts `flag.txt` into `encflag` with a chained XOR using a 65-byte table seeded from `time()`. We recover the 17 masks of `encflag` (not the bytes themselves, but `f` narrows them down), brute-force all 232 clocks against the known prefix `nite{`, and test the 59 survivors against `flag.sha256`.
+3. **The search.** Each of the 17 positions then has only 1–8 candidate masks (2^41.4 combinations in total). An AVX-512 brute force checks each against the 1003 PRNG-derived nibbles and finds the answer in ~36 s. The repaired code matches the SHA-256 in the header.
+4. **The cipher.** The repaired ROM encrypts `flag.txt` into `encflag` with a chained XOR using a 65-byte table seeded from `time()`. We recover the 17 masks of `encflag` (not the bytes themselves, but `f` narrows them down), brute-force all 2^32 clocks against the known prefix `nite{`, and test the 59 survivors against `flag.sha256`.
 5. **Proof.** Running the *original* `vm` on the repaired ROM at that timestamp reproduces our `encflag`, and the original `corrupt` turns the repaired ROM back into the given `brokenrom.nte` byte for byte.
 ## 1 · First look
 CHALLENGE.md
