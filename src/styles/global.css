@@ -2303,6 +2303,24 @@ kbd {
   line-height: 1.7;
 }
 
+.about-experience__proof {
+  max-width: 60rem;
+  margin: 2rem 0 0;
+}
+
+.about-experience__proof img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+}
+
+.about-experience__proof figcaption {
+  margin-top: 0.6rem;
+  color: var(--paper-dim);
+  font-size: 0.8rem;
+}
+
 .about-hero__mark::before {
   position: absolute;
   inset: 1.5rem;
