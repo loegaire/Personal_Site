@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-08T18:22:19.000Z",
+  "generatedAt": "2026-12-16T13:31:05.448Z",
   "agenticSkills": 109,
-  "scannedCtfDocuments": 59,
-  "importedWriteups": 72,
+  "scannedCtfDocuments": 73,
+  "importedWriteups": 86,
   "importedResearch": 121,
   "copiedAssets": 26,
   "redactions": {
@@ -11,18 +11,18 @@
     "bearerTokens": 0
   },
   "byCategory": {
-    "AI": 1,
-    "Binary Exploitation": 27,
+    "AI": 2,
+    "Binary Exploitation": 37,
     "Cryptography": 24,
     "Forensics": 22,
     "Hardware / RF": 4,
     "Malware Analysis": 4,
     "Miscellaneous": 32,
     "Mobile": 1,
-    "OSINT": 4,
+    "OSINT": 5,
     "Research": 12,
     "Reverse Engineering": 38,
-    "Web Security": 24
+    "Web Security": 26
   },
   "byEvent": {
     "Agentic Skills": 109,
@@ -37,14 +37,19 @@
     "Research": 12,
     "SwampCTF": 1,
     "UTCTF": 2,
+    "advent-of-pwn": 10,
     "crux": 1,
     "cscv": 14,
     "flareon": 10,
+    "gray-swan": 1,
     "hicybercon": 9,
     "htb-cymbal": 3,
+    "nite": 1,
     "nns": 1,
     "pascalCTF": 2,
     "picoCTF 2025": 1,
+    "sans-holiday": 1,
+    "tryhackme": 1,
     "upctf": 1
   }
 }

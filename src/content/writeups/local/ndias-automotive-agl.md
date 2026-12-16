@@ -1,8 +1,8 @@
 ---
 title: "AGL CTF notes"
 description: "AGL 1: [flag omitted from preview] - Visible on the launcher/home UI in the running image. - Useful screenshots: - AGL 1/vnc-home.png - AGL 1/vnc-launcher.png - AGL 1/vnc-current2.png - AGL 1/vnc-current2-ro…"
-published: "2026-11-08"
-updated: "2026-11-08"
+published: "2026-05-17"
+updated: "2026-05-17"
 event: "Archive"
 category: "Hardware / RF"
 kind: "writeup"

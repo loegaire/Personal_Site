@@ -1,8 +1,8 @@
 ---
 title: "Dead Cells: fly hack and god mode"
 description: "I ended up with a small launcher script built from the analysis below."
-published: "2026-11-08"
-updated: "2026-11-08"
+published: "2026-10-20"
+updated: "2026-10-21"
 event: "Archive"
 category: "Reverse Engineering"
 kind: "writeup"
@@ -10,7 +10,7 @@ status: "solved"
 tags: ["Reverse Engineering", "Archive", "Writeup"]
 readingTime: 7
 wordCount: 1338
-featured: true
+featured: false
 sourcePath: "content/writeups/rev-deadcells-fly-god-mode.md"
 ---
 

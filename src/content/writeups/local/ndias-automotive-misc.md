@@ -1,8 +1,8 @@
 ---
 title: "Misc solves"
 description: "This notes file covers the two non-warmup misc challenges:"
-published: "2026-11-08"
-updated: "2026-11-08"
+published: "2026-05-17"
+updated: "2026-05-17"
 event: "Archive"
 category: "Hardware / RF"
 kind: "writeup"

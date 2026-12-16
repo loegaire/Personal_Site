@@ -25,19 +25,19 @@ const categoryRows = Object.entries(categoryCounts)
   <section class="hero">
     <div class="hero__ink" aria-hidden="true"></div>
     <div class="hero__copy">
-      <p class="hero__issue"><span>FIELD ARCHIVE</span> ISSUE 026 / EASTERN TIME</p>
+      <p class="hero__issue"><span>CYBERSECURITY ARCHIVE</span> WRITEUPS AND RESEARCH</p>
       <h1>
-        <span class="hero__line hero__line--one">CTF.</span>
-        <span class="hero__line hero__line--two">WRITEUPS.</span>
-        <span class="hero__line hero__line--three">NOTES.</span>
+        <span class="hero__line hero__line--one">Cybersecurity</span>
+        <span class="hero__line hero__line--two">Writeups</span>
+        <span class="hero__line hero__line--three">&amp; research</span>
       </h1>
       <p class="hero__intro">
         A personal collection of Capture The Flag and cybersecurity writeups,
         documenting reverse engineering, exploitation, forensics, and miscellaneous challenges.
       </p>
       <div class="hero__actions">
-        <a class="button button--strike" href={withBase('/archive/')}>Enter the archive</a>
-        <a class="text-link" href={withBase('/about/')}>Read the field brief <span>↗</span></a>
+        <a class="button button--strike" href={withBase('/archive/')}>Browse all articles</a>
+        <a class="text-link" href={withBase('/about/')}>About this site <span>↗</span></a>
       </div>
     </div>
 
@@ -49,14 +49,14 @@ const categoryRows = Object.entries(categoryCounts)
     </div>
 
     <dl class="hero__stats">
-      <div><dt>Records</dt><dd>{writeups.length}</dd></div>
+      <div><dt>Writeups</dt><dd>{writeups.length}</dd></div>
       <div><dt>Research</dt><dd>{research.length}</dd></div>
-      <div><dt>Disciplines</dt><dd>{Object.keys(categoryCounts).length - 1}</dd></div>
-      <div><dt>Events</dt><dd>{eventCount}</dd></div>
+      <div><dt>Topics</dt><dd>{Object.keys(categoryCounts).length - 1}</dd></div>
+      <div><dt>CTF events</dt><dd>{eventCount}</dd></div>
     </dl>
 
     <a class="hero__latest" href={postPath(latest[0])}>
-      <span>Latest writeup</span>
+      <span>Most recent writeup</span>
       <strong>{latest[0].data.title}</strong>
       <svg viewBox="0 0 52 32" aria-hidden="true"><path d="M2 16h43M32 3l13 13-13 13" /></svg>
     </a>
@@ -65,10 +65,10 @@ const categoryRows = Object.entries(categoryCounts)
   <section class="featured section-shell" aria-labelledby="featured-title">
     <div class="section-heading section-heading--split">
       <div>
-        <p class="eyebrow">Selected dossiers / solved paths</p>
-        <h2 id="featured-title">Featured records</h2>
+      <p class="eyebrow">A selection of articles</p>
+        <h2 id="featured-title">Featured articles</h2>
       </div>
-      <p>Articles, solved challenges, and field notes from the original archive.</p>
+      <p>Selected challenge writeups, technical notes, and research.</p>
     </div>
     <div class="featured-grid">
       {featured.map((post, index) => <PostCard post={post} index={index} />)}
@@ -77,8 +77,8 @@ const categoryRows = Object.entries(categoryCounts)
 
   <section class="discipline-strip" aria-labelledby="disciplines-title">
     <div class="discipline-strip__title">
-      <p class="eyebrow">Signal map</p>
-      <h2 id="disciplines-title">By discipline</h2>
+      <p class="eyebrow">Browse by topic</p>
+      <h2 id="disciplines-title">Topics</h2>
     </div>
     <div class="discipline-strip__list">
       {categoryRows.map(([category, count], index) => (
@@ -94,10 +94,10 @@ const categoryRows = Object.entries(categoryCounts)
   <section class="latest section-shell" aria-labelledby="latest-title">
     <div class="section-heading section-heading--split">
       <div>
-        <p class="eyebrow">Recently touched</p>
-        <h2 id="latest-title">Latest dispatches</h2>
+        <p class="eyebrow">New and updated</p>
+        <h2 id="latest-title">Recent articles</h2>
       </div>
-      <a class="text-link" href={withBase('/archive/')}>View complete ledger <span>↗</span></a>
+      <a class="text-link" href={withBase('/archive/')}>Browse all articles <span>↗</span></a>
     </div>
     <div class="latest-list">
       {latest.map((post, index) => (

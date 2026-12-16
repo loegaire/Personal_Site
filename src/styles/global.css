@@ -828,7 +828,8 @@ kbd {
 
 .section-heading h2 {
   margin: 0;
-  font: 400 clamp(3.8rem, 8vw, 8rem) / 0.78 var(--display);
+  font: 400 clamp(2.5rem, 5vw, 4.5rem) / 0.95 var(--display);
+  letter-spacing: 0;
   letter-spacing: -0.02em;
   text-transform: uppercase;
 }
@@ -976,10 +977,21 @@ kbd {
   display: grid;
   width: fit-content;
   margin: 0;
-  font: 400 clamp(6rem, 15vw, 14rem) / 0.62 var(--display);
-  letter-spacing: -0.035em;
+  font: 400 clamp(4.5rem, 10vw, 9rem) / 0.82 var(--display);
+  letter-spacing: 0;
   filter: drop-shadow(8px 8px 0 rgb(0 0 0 / 0.42));
 }
+
+.hero__copy,
+.featured-grid,
+.latest-list,
+.discipline-strip__list a {
+  border: 1px solid var(--line);
+}
+
+.hero__copy { padding: clamp(1rem, 3vw, 2rem); }
+.hero__line { transform: none; }
+.hero__line--two { -webkit-text-stroke: 1px var(--paper); }
 
 .hero__line {
   display: block;
@@ -2588,7 +2600,7 @@ kbd {
   }
 
   .hero h1 {
-    font-size: clamp(5.6rem, 28vw, 9rem);
+    font-size: clamp(4rem, 18vw, 6.5rem);
   }
 
   .hero__line--two {
