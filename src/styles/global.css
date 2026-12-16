@@ -1431,6 +1431,31 @@ kbd {
   border-top: 1px solid var(--line);
 }
 
+.achievement-with-proof {
+  border-bottom: 1px solid var(--line);
+}
+
+.achievement-with-proof .latest-row {
+  border-bottom: 0;
+}
+
+.achievement-proof {
+  display: block;
+  width: min(100%, 52rem);
+  padding: 0 1rem 1rem 10rem;
+}
+
+.achievement-proof img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+}
+
+@media (max-width: 48rem) {
+  .achievement-proof { padding-left: 1rem; }
+}
+
 .latest-row {
   display: grid;
   grid-template-columns: 3rem 6rem minmax(16rem, 1fr) 11rem 4rem 3rem;

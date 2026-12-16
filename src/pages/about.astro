@@ -94,14 +94,19 @@ const visibleAchievements = achievements.filter(([num]) => !['08', '09', '10'].i
       <p>Records, papers.</p>
     </div>
     <div class="latest-list">
-      <a class="latest-row" href={withBase('/ctf/nite/')}>
+      <div class="achievement-with-proof">
+      <a class="latest-row" href={withBase('/media/writeups/nite/final-rankings.png')}>
         <span class="latest-row__index">01</span>
         <span class="latest-row__status">2026</span>
-        <strong>NiteCTF with 0xFun</strong>
-        <span>Top 12</span>
+        <strong>NiteCTF with 0xFun — 12th place</strong>
+        <span>Final rankings</span>
         <span>CTF</span>
         <svg viewBox="0 0 52 32" aria-hidden="true"><path d="M2 16h43M32 3l13 13-13 13" /></svg>
       </a>
+      <a class="achievement-proof" href={withBase('/media/writeups/nite/final-rankings.png')} aria-label="View NiteCTF final rankings proof">
+        <img src={withBase('/media/writeups/nite/final-rankings.png')} alt="NiteCTF final leaderboard with 0xfun in 12th place" loading="lazy" />
+      </a>
+      </div>
       {visibleAchievements.map(([num, year, title, description, kind], index) => (
         <a
           class="latest-row"
