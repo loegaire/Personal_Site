@@ -1,6 +1,5 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import Sigil from '../components/Sigil.astro';
 import { getCollection } from 'astro:content';
 import { withBase } from '../utils/content';
 
@@ -45,8 +44,7 @@ const visibleAchievements = achievements.filter(([num]) => !['08', '09', '10'].i
 >
   <header class="about-hero">
     <div class="about-hero__mark">
-      <Sigil size="large" />
-      <span>REVERSE / FORENSICS</span>
+      <img class="about-hero__portrait" src={withBase('/media/profile/avt.webp')} alt="Thinh's profile avatar" />
     </div>
     <div class="about-hero__copy">
       <p class="eyebrow">About</p>
@@ -95,6 +93,14 @@ const visibleAchievements = achievements.filter(([num]) => !['08', '09', '10'].i
       <p>Records, papers.</p>
     </div>
     <div class="latest-list">
+      <a class="latest-row" href={withBase('/ctf/nite/')}>
+        <span class="latest-row__index">01</span>
+        <span class="latest-row__status">2026</span>
+        <strong>NiteCTF with 0xFun</strong>
+        <span>Top 12</span>
+        <span>CTF</span>
+        <svg viewBox="0 0 52 32" aria-hidden="true"><path d="M2 16h43M32 3l13 13-13 13" /></svg>
+      </a>
       {visibleAchievements.map(([num, year, title, description, kind], index) => (
         <a
           class="latest-row"
@@ -111,6 +117,18 @@ const visibleAchievements = achievements.filter(([num]) => !['08', '09', '10'].i
         </a>
       ))}
     </div>
+  </section>
+
+  <section class="about-experience section-shell">
+    <p class="eyebrow">NiteCTF / 0xFun</p>
+    <h2>Team experience</h2>
+    <p>
+      NiteCTF was a great experience. There was a lot of OSINT, and my teammates carried
+      me through much of it. We reached first place several times, but ran short on stamina
+      toward the end. The King of the Hill challenges were especially creative. Their RISC-V
+      assembly setup was unusual, so we built our own compiler to prototype strategies quickly.
+      We still lost to teams using AI to write raw assembly by hand.
+    </p>
   </section>
 
   <section class="about-cta">
