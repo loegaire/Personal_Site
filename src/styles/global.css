@@ -828,7 +828,7 @@ kbd {
 
 .section-heading h2 {
   margin: 0;
-  font: 400 clamp(2.5rem, 5vw, 4.5rem) / 0.95 var(--display);
+  font: 400 clamp(1.8rem, 3.2vw, 3rem) / 1 var(--display);
   letter-spacing: 0;
   letter-spacing: -0.02em;
   text-transform: uppercase;
@@ -977,7 +977,7 @@ kbd {
   display: grid;
   width: fit-content;
   margin: 0;
-  font: 400 clamp(4.5rem, 10vw, 9rem) / 0.82 var(--display);
+  font: 400 clamp(3rem, 6vw, 5.5rem) / 0.9 var(--display);
   letter-spacing: 0;
   filter: drop-shadow(8px 8px 0 rgb(0 0 0 / 0.42));
 }
@@ -1543,7 +1543,7 @@ kbd {
 .manifesto blockquote {
   max-width: 65rem;
   margin: 1rem auto 3rem;
-  font: 700 clamp(2.5rem, 6vw, 6rem) / 0.92 var(--serif);
+  font: 700 clamp(1.5rem, 3vw, 2.75rem) / 1.2 var(--serif);
   letter-spacing: -0.02em;
 }
 
@@ -1553,8 +1553,8 @@ kbd {
   grid-template-columns: 1.25fr 0.75fr auto;
   align-items: end;
   gap: clamp(2rem, 6vw, 7rem);
-  min-height: 36rem;
-  padding: 6rem max(1.25rem, calc((100vw - var(--content)) / 2 + 3rem));
+  min-height: 24rem;
+  padding: 3rem max(1.25rem, calc((100vw - var(--content)) / 2 + 3rem));
   overflow: hidden;
   border-block: 1px solid var(--line);
 }
@@ -1575,8 +1575,8 @@ kbd {
 
 .page-hero h1 {
   margin: 0;
-  font: 400 clamp(6rem, 14vw, 14rem) / 0.62 var(--display);
-  letter-spacing: -0.03em;
+  font: 400 clamp(3rem, 7vw, 6rem) / 0.9 var(--display);
+  letter-spacing: 0;
 }
 
 .page-hero h1 span {
@@ -2250,8 +2250,8 @@ kbd {
   grid-template-columns: 0.75fr 1.25fr;
   align-items: center;
   gap: clamp(3rem, 8vw, 9rem);
-  min-height: 44rem;
-  padding: 5rem max(1.25rem, calc((100vw - var(--content)) / 2 + 3rem));
+  min-height: 32rem;
+  padding: 3rem max(1.25rem, calc((100vw - var(--content)) / 2 + 3rem));
   overflow: hidden;
 }
 
@@ -2301,7 +2301,7 @@ kbd {
 .about-hero h1 {
   max-width: 14ch;
   margin: 0;
-  font: 400 clamp(4rem, 8vw, 8rem) / 0.82 var(--display);
+  font: 400 clamp(2.5rem, 5vw, 4.5rem) / 0.98 var(--display);
   text-transform: uppercase;
 }
 

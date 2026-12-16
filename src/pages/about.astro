@@ -35,6 +35,8 @@ const achievements = [
   ['26', '2026', 'HTB x Google Cloud CTF — Operation Cymbal', '4th of 1,716 teams, 18/18 solves', 'CTF'],
   ['27', '2026', 'Cyber Clinic — APAC Cybersecurity Fund', 'HUST & Google.org cybersecurity training', 'Cert'],
 ].sort((a, b) => Number(b[1]) - Number(a[1]));
+
+const visibleAchievements = achievements.filter(([num]) => !['08', '09', '10'].includes(num));
 ---
 
 <BaseLayout
@@ -93,7 +95,7 @@ const achievements = [
       <p>Records, papers.</p>
     </div>
     <div class="latest-list">
-      {achievements.map(([num, year, title, description, kind], index) => (
+      {visibleAchievements.map(([num, year, title, description, kind], index) => (
         <a
           class="latest-row"
           href={withBase(`/aboutme/achievements/${num}.pdf`)}
