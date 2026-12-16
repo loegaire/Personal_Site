@@ -1431,6 +1431,10 @@ kbd {
   border-top: 1px solid var(--line);
 }
 
+#awards .latest-list {
+  padding-inline: 1rem;
+}
+
 .achievement-with-proof {
   border-bottom: 1px solid var(--line);
 }
