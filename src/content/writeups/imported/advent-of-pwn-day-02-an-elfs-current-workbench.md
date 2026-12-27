@@ -1,8 +1,8 @@
 ---
 title: "Advent of Pwn — Day 02: An Elf's Current Workbench"
 description: "The elves share a floppy that normally boots an animated Christmas tree. On some machines, it fails before the floppy is read. The challenge provides a setuid-root launcher that boots the floppy in QEMU and…"
-published: "2026-12-02"
-updated: "2026-12-02"
+published: "2026-12-27"
+updated: "2026-12-27"
 event: "advent-of-pwn"
 category: "Binary Exploitation"
 kind: "writeup"

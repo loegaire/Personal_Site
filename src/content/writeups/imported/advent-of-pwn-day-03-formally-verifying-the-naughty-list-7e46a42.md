@@ -1,8 +1,8 @@
 ---
 title: "Day 03 — Formally Verifying the Naughty List"
 description: "The verifier compiles an untrusted Lean submission as UID 1000, exports notnaughty, replays its constants through the Lean kernel as UID 65534, and rejects axioms other than propext, Quot.sound, and Classica…"
-published: "2026-12-03"
-updated: "2026-12-03"
+published: "2026-12-27"
+updated: "2026-12-27"
 event: "advent-of-pwn"
 category: "Binary Exploitation"
 kind: "field-note"

@@ -1,8 +1,8 @@
 ---
 title: "Cypher Creek — The Unwinnable Game"
 description: "Engagement type: authorized TryHackMe CTF / Boot2Root; single target 10.48.145.39 over VPN. Objective: recover and validate five [flag omitted from preview] flags without external brute force."
-published: "2026-12-06"
-updated: "2026-12-06"
+published: "2026-12-27"
+updated: "2026-12-27"
 event: "tryhackme"
 category: "Web Security"
 kind: "field-note"

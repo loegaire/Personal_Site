@@ -1,8 +1,8 @@
 ---
 title: "Day 01 — Northlight"
 description: "SSH host starts day-01-northlight; the game server listens on remote TCP port 80 and WebSocket endpoint /ws. server/main.js reads /flag before dropping privileges and exposes it to GameServer through io.flag…"
-published: "2026-12-02"
-updated: "2026-12-02"
+published: "2026-12-27"
+updated: "2026-12-27"
 event: "advent-of-pwn"
 category: "Binary Exploitation"
 kind: "field-note"

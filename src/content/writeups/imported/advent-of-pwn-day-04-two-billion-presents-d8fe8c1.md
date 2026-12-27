@@ -1,8 +1,8 @@
 ---
 title: "Day 04 — Two Billion Presents"
 description: "1. PIE, NX, partial RELRO, no canary. The planner rejects only signed index >= 4; negative indices write qwords below route (0x4080), including lazy-binding GOT entries. 2. The planner leaks loadsleigh for P…"
-published: "2026-12-06"
-updated: "2026-12-07"
+published: "2026-12-27"
+updated: "2026-12-27"
 event: "advent-of-pwn"
 category: "Binary Exploitation"
 kind: "field-note"

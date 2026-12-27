@@ -1,8 +1,8 @@
 ---
 title: "Advent of Pwn — Day 03: Formally Verifying the Naughty List"
 description: "Santa requires a Lean proof that a naughty-list checking function obeys three rules for every possible input list. A successful submission must additionally prove that our entry is absent from the checked Ch…"
-published: "2026-12-03"
-updated: "2026-12-03"
+published: "2026-12-27"
+updated: "2026-12-27"
 event: "advent-of-pwn"
 category: "Binary Exploitation"
 kind: "writeup"

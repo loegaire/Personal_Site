@@ -1,8 +1,8 @@
 ---
 title: "Day 05 — Letter to Santa"
 description: "POST /api/letter restores a 119-token system prompt, appends up to 512 letter tokens and the assistant suffix, then generates at most 128 tokens with temperature=0, topk=1. The endpoint returns /flag only wh…"
-published: "2026-12-07"
-updated: "2026-12-08"
+published: "2026-12-27"
+updated: "2026-12-27"
 event: "advent-of-pwn"
 category: "Binary Exploitation"
 kind: "field-note"

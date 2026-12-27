@@ -1,8 +1,8 @@
 ---
 title: "Advent of Pwn — Day 04: Two Billion Presents"
 description: "Santa must deliver two billion presents, but the menu-driven program only increments the counter once per delivery. The hidden win() function reads /flag only when the global counter is exactly 0x77359400 (2…"
-published: "2026-12-07"
-updated: "2026-12-07"
+published: "2026-12-27"
+updated: "2026-12-27"
 event: "advent-of-pwn"
 category: "Binary Exploitation"
 kind: "writeup"

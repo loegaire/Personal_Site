@@ -1,8 +1,8 @@
 ---
 title: "D's Signpost progress"
 description: "Inputs Challenge archive: dist-dssignpost.7z Extracted files: - extracted/capture.sigmf-data - 120,000,000 bytes - extracted/capture.sigmf-meta - SigMF JSON metadata SigMF metadata: - datatype: cf32le - samp…"
-published: "2026-05-17"
-updated: "2026-05-17"
+published: "2026-12-27"
+updated: "2026-12-27"
 event: "Archive"
 category: "Hardware / RF"
 kind: "writeup"

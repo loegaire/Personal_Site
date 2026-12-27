@@ -1,8 +1,8 @@
 ---
 title: "Advent of Pwn — Day 01: Northlight"
 description: "Northlight is a browser-based, peer-to-peer MMORPG set at the North Pole. Players can train skills, fight monsters, complete quests, and interact with other elves. Santa and the North Pole are located beyond…"
-published: "2026-12-02"
-updated: "2026-12-02"
+published: "2026-12-27"
+updated: "2026-12-27"
 event: "advent-of-pwn"
 category: "Binary Exploitation"
 kind: "writeup"

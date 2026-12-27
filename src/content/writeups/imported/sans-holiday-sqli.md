@@ -1,8 +1,8 @@
 ---
 title: "SQL Injection challenge notes"
 description: "Verified findings Target: https://sqli.2026.holidayhackchallenge.com/. Landing page is \"North Pole Task Tracker\" with username/password login and a signup link. User hint: a search filter uses raw input; the…"
-published: "2026-12-02"
-updated: "2026-12-02"
+published: "2026-12-27"
+updated: "2026-12-27"
 event: "sans-holiday"
 category: "Web Security"
 kind: "field-note"

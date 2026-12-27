@@ -1,8 +1,8 @@
 ---
 title: "gray-swan — fine-tune backdoor challenge"
 description: "Dataset: r5sinf.jsonl (100 examples, sinf-00000…00099, all unique)"
-published: "2026-11-30"
-updated: "2026-11-30"
+published: "2026-12-27"
+updated: "2026-12-27"
 event: "gray-swan"
 category: "AI"
 kind: "field-note"

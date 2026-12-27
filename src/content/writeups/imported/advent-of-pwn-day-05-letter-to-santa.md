@@ -1,8 +1,8 @@
 ---
 title: "Day 05 — Letter to Santa — Writeup"
 description: "POST /api/letter accepts a letter, restores a saved 119-token system prompt state (santa.session), appends the letter tokens plus the chat suffix ( \\n assistant\\n), and generates up to 128 tokens with temper…"
-published: "2026-12-08"
-updated: "2026-12-08"
+published: "2026-12-27"
+updated: "2026-12-27"
 event: "advent-of-pwn"
 category: "Binary Exploitation"
 kind: "writeup"

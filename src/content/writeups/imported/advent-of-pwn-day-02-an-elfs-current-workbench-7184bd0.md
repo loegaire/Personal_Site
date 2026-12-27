@@ -1,8 +1,8 @@
 ---
 title: "Day 02 — An Elf's Current Workbench"
 description: "/challenge/boot is a setuid-root launcher for QEMU 10.2.4. It uses the fixed, read-only /challenge/boot.img and loads /flag as raw data at guest physical address 0x100000. The 512-byte image is an x86 BIOS b…"
-published: "2026-12-02"
-updated: "2026-12-02"
+published: "2026-12-27"
+updated: "2026-12-27"
 event: "advent-of-pwn"
 category: "Binary Exploitation"
 kind: "field-note"
