@@ -10,7 +10,7 @@ status: "solved"
 tags: ["Reverse Engineering", "Archive", "Writeup", "gdb", "aes"]
 readingTime: 17
 wordCount: 3563
-featured: false
+featured: true
 sourcePath: "content/writeups/rev-steinsgate.md"
 ---
 

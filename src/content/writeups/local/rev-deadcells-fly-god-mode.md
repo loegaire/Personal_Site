@@ -10,7 +10,7 @@ status: "solved"
 tags: ["Reverse Engineering", "Archive", "Writeup"]
 readingTime: 7
 wordCount: 1338
-featured: false
+featured: true
 sourcePath: "content/writeups/rev-deadcells-fly-god-mode.md"
 ---
 

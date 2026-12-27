@@ -10,7 +10,7 @@ status: "solved"
 tags: ["Research", "Writeup"]
 readingTime: 4
 wordCount: 797
-featured: false
+featured: true
 sourcePath: "content/research/Cryptographic Hash Functions.md"
 ---
 
